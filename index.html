@@ -54,7 +54,7 @@
       <div class="brand">
         <span class="pulse-dot" id="status-dot"></span>
         <div>
-          <div class="title">J.A.R.V.I.S. <span class="ver-tag">MARK 95 CORE</span></div>
+          <div class="title">J.A.R.V.I.S. <span class="ver-tag">V13.3 CORE</span></div>
           <div class="meta" id="telemetry-bar">LINK: STANDBY • CORE: RTX 4060</div>
         </div>
       </div>
@@ -94,11 +94,32 @@
         </section>
 
         <footer class="hud-footer">
+          <!-- Confirmation / Approval Bar (auto-shows when action confirmation is needed) -->
+          <div id="approval-bar" class="approval-bar hidden">
+            <span class="approval-label">ACTION PENDING CONFIRMATION</span>
+            <div class="approval-actions">
+              <button id="approve-btn" class="approve-btn">CONFIRM</button>
+              <button id="deny-btn" class="deny-btn">CANCEL</button>
+            </div>
+          </div>
+
+          <!-- Mode & Project Scope Controls -->
+          <div class="mode-bar">
+            <div class="mode-chips">
+              <button id="mode-fast" class="mode-chip active" data-mode="fast">FAST</button>
+              <button id="mode-debug" class="mode-chip" data-mode="debug">DEBUG</button>
+            </div>
+            <select id="project-select" class="project-select" title="Scope Knowledge Base to Project">
+              <option value="">ALL PROJECTS</option>
+            </select>
+          </div>
+
           <div class="quick-chips">
             <button class="chip" data-cmd="System diagnostic report.">Diagnostics</button>
-            <button class="chip" data-cmd="Open the Mark 95 faceplate.">Open Mask</button>
-            <button class="chip" data-cmd="Close the Mark 95 faceplate.">Close Mask</button>
+            <button class="chip" data-cmd="What is on my calendar today?">Calendar</button>
+            <button class="chip" data-cmd="List my alarms.">Alarms</button>
           </div>
+
           <div class="composer">
             <button id="mic-btn" class="mic-btn" title="Voice Input">🎙️</button>
             <input id="prompt-input" type="text" placeholder="Enter directive, sir..." autocomplete="off" />
